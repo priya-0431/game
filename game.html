@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Helper Sorting Machine 🤖</title>
+    <link rel="stylesheet" href="./game.css">
+</head>
+<body>
+    <h1>Happy Helper Sorting Machine</h1>
+    <div id="game-area">
+        
+        <div id="zones-container">
+            <div id="zone-square" class="drop-zone" data-accept="square">
+                <span class="label">Square Toys</span>
+                <div class="outline square"></div>
+            </div>
+            <div id="zone-red" class="drop-zone" data-accept="red">
+                <span class="label">Red Snacks</span>
+                <div class="outline red-circle"></div>
+            </div>
+            <div id="zone-circle" class="drop-zone" data-accept="circle">
+                <span class="label">Round Sweets</span>
+                <div class="outline circle"></div>
+            </div>
+        </div>
+
+        <div id="robot-status">
+            <div id="robot-face">😊</div>
+            <div id="feedback-message">Drag the items to the correct zone!</div>
+        </div>
+
+        <div id="item-pile">
+            <div id="item1" class="item draggable red circle" data-type="red circle">🔴</div>
+            <div id="item2" class="item draggable blue square" data-type="blue square">🟦</div>
+            <div id="item3" class="item draggable yellow circle" data-type="circle">🟡</div>
+            <div id="item4" class="item draggable red square" data-type="red square">🟥</div>
+            <div id="item5" class="item draggable green square" data-type="square">🟩</div>
+        </div>
+    </div>
+
+    <div id="win-screen" style="display: none;">
+        <h2>🎉 YOU WON! 🎉</h2>
+        <p>The Happy Helper Robot is so happy!</p>
+        <button onclick="window.location.reload()">Play Again</button>
+    </div>
+
+    <div id="zones-container">
+    </div>
+
+    <script src="./game.js"></script>
+</body>
+</html>
